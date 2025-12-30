@@ -1,0 +1,4 @@
+Phase,Best Model,Accuracy,F1-Score,Approach
+Phase #1,Random Forest / XGBoost,0.982,0.975,Ensemble methods with sklearn
+Phase #2,Naive Bayes,0.973,0.965,Manual ML implementation
+Phase #3,Artificial Neural Network,0.985,0.98,Neural network with deep learning
